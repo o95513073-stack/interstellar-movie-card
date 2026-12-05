@@ -1,0 +1,45 @@
+p {
+    font-family: Arial;
+}
+
+
+
+img {
+    width: 250px;
+    height: 370px;
+    border-radius: 10px;
+}
+
+.title {
+    font-size:32px ;
+}
+
+.rating {
+    font-size: 18px;
+}
+
+.Genre {
+    font-size: 16px;
+}
+
+.description {
+    font-size: 16px;
+    width: 390px;
+    padding-bottom: 17px;
+    line-height:23px;
+}
+
+.button:hover{
+    text-decoration: underline;
+}
+.button {
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 5px;
+}
